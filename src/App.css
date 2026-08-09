@@ -1,0 +1,88 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap');
+
+.app{
+    min-height:100vh;
+    background:#C99299;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.container{
+    width:100%;
+    max-width:1200px;
+    background:#E7C7CA;
+    border-radius:30px;
+    padding:50px;
+}
+
+h1{
+    text-align:center;
+    font-family:"Playfair Display",serif;
+    color:#A7777E;
+    font-size:70px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#A7777E;
+    font-family:"Playfair Display",serif;
+    font-style:italic;
+    font-size:22px;
+    margin-bottom:40px;
+}
+
+.generator-card{
+    background:#F6EBEC;
+    padding:30px;
+    border-radius:22px;
+}
+
+label{
+    display:block;
+    color:#7F6467;
+    margin-bottom:10px;
+    font-family:Poppins;
+}
+
+textarea{
+    width:100%;
+    height:180px;
+    border-radius:18px;
+    border:1px solid #E2C6C8;
+    padding:20px;
+    resize:none;
+    outline:none;
+    font-size:18px;
+    font-family:Poppins;
+    background:white;
+    color:#7F6467;
+}
+
+.slider{
+    margin:30px 0;
+}
+
+input[type="range"]{
+    width:100%;
+    accent-color:#B57D84;
+}
+
+button{
+    width:100%;
+    padding:18px;
+    border:none;
+    border-radius:16px;
+    background:#B57D84;
+    color:white;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#A86F77;
+}
